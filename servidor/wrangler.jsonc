@@ -1,0 +1,8 @@
+// Worker que entrega o manifest das atualizações do app DAVI. Publicar: npx wrangler deploy (nesta pasta).
+{
+  "name": "davi-atualizacoes",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": false }
+}
